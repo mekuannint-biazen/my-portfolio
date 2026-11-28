@@ -10,7 +10,14 @@ const projects = [
     link: "https://tourist-guide-three.vercel.app",
     github: "https://github.com/mekuannint-biazen/Tourist-Guide",
   },
-
+{
+  title: "Price Tracker",
+  description:
+    "A full-stack price tracking platform featuring product data collection, price monitoring, and analytics, built to help users track marketplace prices in Ethiopia.",
+  image: "/projects/jiji-tracker.png",
+  tags: ["React", "Python", "FastAPI", "MongoDB"],
+  link: "YOUR_GITHUB_REPOSITORY_LINK",
+},
   {
     title: "Fintech Dashboard",
     description:
