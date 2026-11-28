@@ -35,7 +35,7 @@ const AboutMe = () => {
 {/* Personal Statement */}
 <div className="text-center max-w-4xl mx-auto pt-6 mb-12 animate-fade-in animation-delay-100">
   <p className="text-base text-muted-foreground leading-relaxed">
-    I’m Mekuannint, a web developer and master’s student in cybersecurity in computer science at GWU. I enjoy building clean, reliable web applications, working with real users, and continuously improving my skills across software development, and secure-by-design systems.
+    I’m Mekuannint Biazen, a web developer and AI foundation I enjoy building clean, reliable web applications, working with real users, and continuously improving my skills across software development, and secure-by-design systems.
   </p>
 </div>
         {/* Main Content */}
